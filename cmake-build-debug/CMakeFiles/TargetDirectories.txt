@@ -1,0 +1,3 @@
+/Users/anthonylam/CLionProjects/Project1tucp/cmake-build-debug/CMakeFiles/Project1tucp.dir
+/Users/anthonylam/CLionProjects/Project1tucp/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/anthonylam/CLionProjects/Project1tucp/cmake-build-debug/CMakeFiles/rebuild_cache.dir
